@@ -1,0 +1,6 @@
+{
+  "name": "LaptopHub",
+  "description": "An online laptop store offering Gaming, Student, Business, and MacBooks with direct cart management and social enquiries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

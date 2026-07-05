@@ -1,0 +1,53 @@
+{
+  "collections": {
+    "laptops": {
+      "description": "Collection storing high-fidelity computing rigs, notebooks and laptops synced with Firestore",
+      "schema": {
+        "id": "string",
+        "name": "string",
+        "brand": "string",
+        "category": "string",
+        "price": "number",
+        "originalPrice": "number (optional)",
+        "imageUrl": "string",
+        "description": "string",
+        "specs": {
+          "processor": "string",
+          "ram": "string",
+          "storage": "string",
+          "graphics": "string",
+          "screen": "string"
+        },
+        "isNewArrival": "boolean"
+      }
+    },
+    "settings": {
+      "description": "Global config store, including customizable store locations, phone support lines, operating hours and contact metadata",
+      "schema": {
+        "storeName": "string",
+        "subtitle": "string",
+        "phone1": "string",
+        "phone2": "string",
+        "email1": "string",
+        "email2": "string",
+        "addressLine1": "string",
+        "addressLine2": "string",
+        "hoursLine1": "string",
+        "hoursLine2": "string",
+        "whatsappUrl": "string",
+        "instagramUrl": "string"
+      }
+    },
+    "contact_messages": {
+      "description": "Collection storing customer enquiries and support messages sent from the Contact page",
+      "schema": {
+        "id": "string",
+        "name": "string",
+        "email": "string",
+        "subject": "string",
+        "message": "string",
+        "createdAt": "string"
+      }
+    }
+  }
+}
